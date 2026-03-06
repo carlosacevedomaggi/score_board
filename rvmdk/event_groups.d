@@ -1,0 +1,15 @@
+.\rvmdk\event_groups.o: third_party\FreeRTOS\Source\event_groups.c
+.\rvmdk\event_groups.o: D:\ARM\ARM\v5\Bin\..\include\stdlib.h
+.\rvmdk\event_groups.o: .\third_party\FreeRTOS\Source\include\FreeRTOS.h
+.\rvmdk\event_groups.o: D:\ARM\ARM\v5\Bin\..\include\stddef.h
+.\rvmdk\event_groups.o: D:\ARM\ARM\v5\Bin\..\include\stdint.h
+.\rvmdk\event_groups.o: .\sources\FreeRTOSConfig.h
+.\rvmdk\event_groups.o: .\third_party\FreeRTOS\Source\include\projdefs.h
+.\rvmdk\event_groups.o: .\third_party\FreeRTOS\Source\include\portable.h
+.\rvmdk\event_groups.o: .\third_party\FreeRTOS\Source\include\deprecated_definitions.h
+.\rvmdk\event_groups.o: .\third_party\FreeRTOS\Source\portable\RVDS\ARM_CM4F\portmacro.h
+.\rvmdk\event_groups.o: .\third_party\FreeRTOS\Source\include\mpu_wrappers.h
+.\rvmdk\event_groups.o: .\third_party\FreeRTOS\Source\include\task.h
+.\rvmdk\event_groups.o: .\third_party\FreeRTOS\Source\include\list.h
+.\rvmdk\event_groups.o: .\third_party\FreeRTOS\Source\include\timers.h
+.\rvmdk\event_groups.o: .\third_party\FreeRTOS\Source\include\event_groups.h
